@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://yassinbehi.com"),
+  metadataBase: new URL("https://yassinelbehi.vercel.app"),
   title: "Yassin El Behi — Web & AI Developer",
   description:
     "Freelance web and AI developer. Software engineering student and certified AI developer (Claude Code Partner Program), building web applications, AI features and dashboards for real business needs.",
@@ -33,7 +33,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap"
           rel="stylesheet"
         />
       </head>
